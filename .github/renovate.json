@@ -2,5 +2,19 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "github>Moraxyc/renovate-config"
+  ],
+  "packageRules": [
+    {
+      "description": "Allow Nix lock file maintenance on Mondays and Tuesdays",
+      "matchManagers": [
+        "nix"
+      ],
+      "matchUpdateTypes": [
+        "lockFileMaintenance"
+      ],
+      "schedule": [
+        "* * * * 1,2"
+      ]
+    }
   ]
 }
