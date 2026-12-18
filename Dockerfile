@@ -1,4 +1,4 @@
-FROM rust:1.100-alpine@sha256:8d0e82abfdf9a38071e07cabc5afba4ddbe077631a80e4e742a760c38beadc33 AS build
+FROM rust:1.100-alpine@sha256:68c96a48cf7f805dc474b7f73379b03b79753d9894bf35d2fbdfa5c59b06e8b0 AS build
 WORKDIR /build
 RUN apk add --no-cache musl-dev
 RUN rustup target add x86_64-unknown-linux-musl
